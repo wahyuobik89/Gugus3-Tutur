@@ -277,7 +277,7 @@ fill('s',[["👤", "Pembina", "Pengawas SD/TK Kecamatan Tutur"], ["👤", "Penas
 fill('m',[['📱','Media interaktif','Pratinjau dan unduhan belum ditautkan.'],['🎬','Video pembelajaran','Tambahkan tautan video.'],['📖','Buku digital','Tambahkan file buku.']]);
 fill('b',[['👥','Pertemuan Rutin dan Kolaborasi Guru','<small>KEGIATAN KKG</small><p>Ruang berbagi pengalaman dan penguatan komunitas belajar guru.</p>'],['💡','Pengembangan Media Pembelajaran Digital','<small>INOVASI PEMBELAJARAN</small><p>Mendorong kreativitas guru melalui pemanfaatan teknologi pendidikan.</p>'],['🏆','Workshop dan Berbagi Praktik Baik','<small>PENGEMBANGAN PROFESI</small><p>Kolaborasi untuk meningkatkan kualitas pembelajaran di sekolah.</p>']]);
 [...$('b').children].forEach((c,i)=>c.id='berita'+i);
-fill('gl',[['📸','Foto kegiatan 1','Ganti dengan foto asli.'],['📸','Foto kegiatan 2','Ganti dengan foto asli.'],['🎥','Video kegiatan','Ganti dengan video asli.']]);
+fill('gl',[['🏐','Lomba Voli PGRI','Tim Voli Guru Gugus 3 Tutur'],['📷','Foto kegiatan 2','Ganti dengan foto asli'],['🎬','Video kegiatan','Ganti...
 fill('u',[['📕','PDF','Tautan file menyusul.'],['📘','Word','Tautan file menyusul.'],['📗','Excel','Tautan file menyusul.']]);
 $('kelas').innerHTML=[1,2,3,4,5,6].map(k=>`<option value="${k}">Kelas ${k}</option>`).join('');
 const adm=()=>fill('adm',['Pendidikan Pancasila','Bahasa Indonesia','Matematika','IPAS','Seni Budaya','PJOK','PAI','BTQ'].filter(n=>n!='IPAS'||$('kelas').value>2).map(n=>['📁',n,'Kelas '+$('kelas').value+': modul ajar, prota, promes']));
